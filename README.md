@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="Cover: three cocktails in front of the Milan cathedral" width="100%" />
+</p>
+
 # Milan Cocktail Days
 
 Marketing website for **Milan Cocktail Days**, built with [Astro](https://astro.build).
@@ -40,7 +44,7 @@ Configured via environment variables (see `.env.example`):
 ```bash
 npm install
 npm run dev        # local dev server
-npm run build       # production build
+npm run build      # production build
 npm run preview     # preview build
 npm run optimize-images   # optimize images in public/
 ```
