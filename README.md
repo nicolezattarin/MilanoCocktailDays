@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Line drawings of ten cocktail glasses, one of them filled in red" width="100%" />
+  <img src="assets/cover.png" alt="Cover: three cocktails in front of the Milan cathedral" width="100%" />
 </p>
 
 # Milan Cocktail Days
